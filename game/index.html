@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Emberwild: a 2D canvas survival game. Gather, craft, keep the fire lit, and outlast the wolves for three nights in the vale.">
+<meta name="theme-color" content="#1b2b1a">
+<title>Emberwild — a survival game</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #0c0f14; }
+  #stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  canvas { width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); display: block; background: #1a2b1a; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Emberwild: survive three days in the pine vale. Gather wood, stone, fiber and berries, craft a torch and a campfire, and keep the dusk wolves at bay."></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script src="./src/rng.js"></script>
+<script src="./src/sky.js"></script>
+<script src="./src/world.js"></script>
+<script src="./src/player.js"></script>
+<script src="./src/wolves.js"></script>
+<script src="./src/gather.js"></script>
+<script src="./src/crafting.js"></script>
+<script src="./src/sounds.js"></script>
+<script src="./src/hud.js"></script>
+<script src="./src/render.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
